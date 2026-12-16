@@ -179,13 +179,12 @@ Ask the transportation provider for the seating diagram and specifications of th
 
 Understanding a motorcoach seating chart can help you organize passengers, prepare seat assignments, and make better transportation decisions.
 
-[Coach Bus US](https://coachbusus.com/) helps groups explore charter bus transportation solutions for different travel needs across the United States. Whether you are organizing a school outing, corporate event, sports trip, wedding, or private group journey, discussing your requirements can help you find an appropriate transportation option.
+Coach Bus US helps groups explore charter bus transportation solutions for different travel needs across the United States. Whether you are organizing a school outing, corporate event, sports trip, wedding, or private group journey, discussing your requirements can help you find an appropriate transportation option.
 
 Ready to arrange transportation for your group?
 
 [Get a Quote](https://coachbusus.com/get-quote/)
 
-Call Now: +1 (619) 342-1538
 
 ## Frequently Asked Questions
 
