@@ -181,11 +181,6 @@ Understanding a motorcoach seating chart can help you organize passengers, prepa
 
 Coach Bus US helps groups explore charter bus transportation solutions for different travel needs across the United States. Whether you are organizing a school outing, corporate event, sports trip, wedding, or private group journey, discussing your requirements can help you find an appropriate transportation option.
 
-Ready to arrange transportation for your group?
-
-[Get a Quote](https://coachbusus.com/get-quote/)
-
-
 ## Frequently Asked Questions
 
 ### 1. What is a motorcoach seating chart?
