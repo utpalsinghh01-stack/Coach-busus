@@ -1,4 +1,4 @@
-name: Deploy survey site to GitHub Pages
+name: Deploy Coach Bus US article website to GitHub Pages
 on:
   push:
     branches: [main]
